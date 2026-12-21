@@ -7,6 +7,10 @@ Vx.x.x(TPL)
 -   Dependencies Changes
 -  
 
+V1.4.19
+### Feature
+- fix: 修复查找器查找表头不全问题
+
 V1.4.18
 ### Feature
 - fix: 修复虚拟行边界处方向键向上移动卡住

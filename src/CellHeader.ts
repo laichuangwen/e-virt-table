@@ -202,7 +202,7 @@ export default class CellHeader extends BaseCell {
         });
     }
     getFinderText(): string {
-        const displayText = this.displayText;
+        const displayText = this.getText();
         if (typeof this.formatterFinderHeaderValue !== 'function') {
             return displayText;
         }
